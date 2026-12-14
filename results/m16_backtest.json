@@ -3,26 +3,26 @@
   "models": {
     "uniform_baseline": {
       "model_name": "uniform_baseline",
-      "mean_log_loss": 2.4894,
-      "mean_brier_score": 0.90663,
+      "mean_log_loss": 2.48888,
+      "mean_brier_score": 0.90657,
       "top3_hit_rate": 37.1,
       "diebold_mariano_stat": 0.0,
       "diebold_mariano_p_value": 1.0
     },
     "hot_3": {
       "model_name": "hot_3",
-      "mean_log_loss": 2.49758,
-      "mean_brier_score": 0.90843,
-      "top3_hit_rate": 35.54,
-      "diebold_mariano_stat": 4.6078,
+      "mean_log_loss": 2.49694,
+      "mean_brier_score": 0.90834,
+      "top3_hit_rate": 35.6,
+      "diebold_mariano_stat": 4.534,
       "diebold_mariano_p_value": 0.0,
-      "dm_p_adjusted": 5e-06,
+      "dm_p_adjusted": 8e-06,
       "is_significantly_better": false
     },
     "cold_3": {
       "model_name": "cold_3",
-      "mean_log_loss": 2.49058,
-      "mean_brier_score": 0.90666,
+      "mean_log_loss": 2.49006,
+      "mean_brier_score": 0.9066,
       "top3_hit_rate": 37.1,
       "diebold_mariano_stat": 2.097,
       "diebold_mariano_p_value": 0.036,
@@ -31,20 +31,20 @@
     },
     "bayes": {
       "model_name": "bayes",
-      "mean_log_loss": 2.50461,
-      "mean_brier_score": 0.90853,
-      "top3_hit_rate": 35.6,
-      "diebold_mariano_stat": 6.185,
+      "mean_log_loss": 2.50393,
+      "mean_brier_score": 0.90846,
+      "top3_hit_rate": 35.66,
+      "diebold_mariano_stat": 6.1186,
       "diebold_mariano_p_value": 0.0,
       "dm_p_adjusted": 0.0,
       "is_significantly_better": false
     },
     "markov_1": {
       "model_name": "markov_1",
-      "mean_log_loss": 2.65885,
-      "mean_brier_score": 0.92518,
+      "mean_log_loss": 2.65872,
+      "mean_brier_score": 0.92516,
       "top3_hit_rate": 34.0,
-      "diebold_mariano_stat": 18.0136,
+      "diebold_mariano_stat": 18.0704,
       "diebold_mariano_p_value": 0.0,
       "dm_p_adjusted": 0.0,
       "is_significantly_better": false
