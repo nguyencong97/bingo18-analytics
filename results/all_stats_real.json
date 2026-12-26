@@ -4,7 +4,7 @@
     "total_draws": 101516,
     "version": "1.0.0",
     "seed": 20261109,
-    "computed_at": "2026-12-26T02:41:32.329312"
+    "computed_at": "2026-12-26T09:06:57.654562"
   },
   "m1_m2_distribution": {
     "n": 101516,
@@ -648,7 +648,7 @@
       "expected_mean_gap": 72.0,
       "max_gap": 468,
       "ks_statistic": 0.0439,
-      "ks_p_value": 0.010196156389872662,
+      "ks_p_value": 0.010196156389872594,
       "is_geometric": false
     },
     "5": {
