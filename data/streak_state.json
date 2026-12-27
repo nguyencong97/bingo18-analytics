@@ -1,5 +1,5 @@
 {
-  "last_processed_draw_id": "0202989",
+  "last_processed_draw_id": "0203030",
   "campaigns": {
     "LON": {
       "in_progress": false,
@@ -7,13 +7,13 @@
       "start_draw_id": null
     },
     "NHO": {
-      "in_progress": true,
-      "current_step": 2,
-      "start_draw_id": "0202989"
+      "in_progress": false,
+      "current_step": 0,
+      "start_draw_id": null
     }
   },
   "warned_gaps": {
     "LON": 0,
-    "NHO": 12
+    "NHO": 0
   }
 }
